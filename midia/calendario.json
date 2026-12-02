@@ -645,5 +645,29 @@
   "status": "publicado",
   "media_id": "instagram DgbaSW4BZiM; tiktok 7714517588507626772; youtube UbmQbDqyA4M",
   "obs": "Vídeo de IA (Gemini) com fala; marcado como IA nas 3 redes. Publicado 01/12 22h48 via Metricool a pedido do dono."
+ },
+ {
+  "data": "2026-12-02",
+  "ordem": 2,
+  "tipo": "reel",
+  "grade": false,
+  "video": "https://gzanata7.github.io/midia/ia/IA_turista_x_carioca.mp4",
+  "capa": null,
+  "legenda": "Turista × carioca na praia 😂\nManda pro amigo que leva a casa inteira 👇\n\n#riodejaneiro #copacabana #turista #carioca #humor",
+  "legenda_tiktok": "Turista × carioca na praia 😂 Manda pro amigo que leva a casa inteira",
+  "status": "agendado",
+  "obs": "Metricool 02/12 18h: Instagram como reel de teste + TikTok + YouTube. Vídeo de IA. Aprovado pelo dono no chat."
+ },
+ {
+  "data": "2026-12-03",
+  "ordem": 1,
+  "tipo": "reel",
+  "grade": false,
+  "video": "https://gzanata7.github.io/midia/ia/IA_reveillon_varanda.mp4",
+  "capa": null,
+  "legenda": "Já imaginou começar 2027 daqui? 🎆\nComenta RÉVEILLON que a gente te manda as datas 👇\n\n#reveillon #copacabana #riodejaneiro #reveillon2027 #anonovo",
+  "legenda_tiktok": "Já imaginou começar 2027 daqui? 🎆 Comenta RÉVEILLON",
+  "status": "agendado",
+  "obs": "Metricool 03/12 07h: Instagram (reel normal) + TikTok + YouTube. Vídeo de IA. Aprovado pelo dono no chat."
  }
 ]

@@ -582,7 +582,7 @@
   "legenda": "Primeira vez no Rio: qual você visita primeiro? 1, 2, 3 ou 4? 👇\n\n1. Cristo Redentor\n2. Pão de Açúcar\n3. Arpoador\n4. Copacabana\n\nComenta o número e manda pro amigo que vai com você 😍\n🏖️ Hospedagem a pé da praia no Leblon, em Ipanema e em Niterói: link na bio.\n\n#riodejaneiro #cristoredentor #paodeacucar #arpoador #copacabana",
   "legenda_tiktok": "Primeira vez no Rio: qual você visita primeiro? 1, 2, 3 ou 4? 👇 Comenta o número! #riodejaneiro #cristoredentor #paodeacucar #arpoador #copacabana",
   "status": "publicado",
-  "obs": "Publicado em 01/12 às 22h10 via Metricool nas 3 redes, com trilha instrumental. Aprovado pelo dono no chat.",
+  "obs": "Publicado em 01/12 às 22h10 via Metricool nas 3 redes, com trilha instrumental. Aprovado pelo dono no chat. 01/12 ~22h40: dono pediu para apagar nas 3 redes; API sem permissão, apagar pelos apps.",
   "media_id": "instagram DgbV7FfgnUv; tiktok 7714507837237415174; youtube jTzX_Zsr7R8"
  },
  {
@@ -632,5 +632,18 @@
   "legenda_tiktok": "Rio nublado também é Rio 🩶 Vem assim mesmo? Comenta RIO 👇 #riodejaneiro #rionublado #cristoredentor #paodeacucar",
   "status": "pendente",
   "obs": "Série Rio (banco grátis Pexels/Pixabay). Vídeo sem música: colocar áudio em alta ao postar. Só publica com aprovação do dono."
+ },
+ {
+  "data": "2026-12-01",
+  "ordem": 2,
+  "tipo": "reel",
+  "grade": false,
+  "video": "https://gzanata7.github.io/midia/2026-12/IA0112_nevoa_copacabana.mp4",
+  "capa": null,
+  "legenda": "Clima londrino em Copacabana 🌫️\nComenta RIO se você vinha assim mesmo 👇\n\n#copacabana #riodejaneiro #nevoa #carioca #humor",
+  "legenda_tiktok": "Clima londrino em Copacabana 🌫️ Comenta RIO 👇",
+  "status": "publicado",
+  "media_id": "instagram DgbaSW4BZiM; tiktok 7714517588507626772; youtube UbmQbDqyA4M",
+  "obs": "Vídeo de IA (Gemini) com fala; marcado como IA nas 3 redes. Publicado 01/12 22h48 via Metricool a pedido do dono."
  }
 ]

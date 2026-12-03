@@ -664,11 +664,23 @@
   "ordem": 1,
   "tipo": "reel",
   "grade": false,
+  "video": "https://gzanata7.github.io/midia/ia/IA_paris_ipanema.mp4",
+  "capa": "https://gzanata7.github.io/midia/ia/IA_paris_ipanema_capa.jpg",
+  "legenda": "Já fui pra Paris, Nova York, Dubai… nada é igual a isso aqui 🤍\n📍 Pôr do sol no Arpoador, Ipanema\n\nComenta IPANEMA que a gente te manda o apê a pé da praia 🌊\n\n#ipanema #arpoador #riodejaneiro #pordosol #cidademaravilhosa",
+  "legenda_tiktok": "Nada é igual a isso aqui 🤍 Comenta IPANEMA",
+  "status": "agendado",
+  "obs": "Metricool 03/12 07h: Instagram (reel normal) + TikTok + YouTube, marcado como IA. Pedido do dono em 02/12: primeiro da fila nas 3 plataformas. Vídeo de IA (prompt 'Já fui pra Paris', lote 2)."
+ },
+ {
+  "data": "2026-12-03",
+  "ordem": 2,
+  "tipo": "reel",
+  "grade": false,
   "video": "https://gzanata7.github.io/midia/ia/IA_reveillon_varanda.mp4",
   "capa": null,
   "legenda": "Já imaginou começar 2027 daqui? 🎆\nComenta RÉVEILLON que a gente te manda as datas 👇\n\n#reveillon #copacabana #riodejaneiro #reveillon2027 #anonovo",
   "legenda_tiktok": "Já imaginou começar 2027 daqui? 🎆 Comenta RÉVEILLON",
   "status": "agendado",
-  "obs": "Metricool 03/12 07h: Instagram (reel normal) + TikTok + YouTube. Vídeo de IA. Aprovado pelo dono no chat."
+  "obs": "Metricool 03/12 18h (movido das 7h a pedido do dono em 02/12, para o Paris/Ipanema sair primeiro): Instagram (reel normal) + TikTok + YouTube. Vídeo de IA. Aprovado pelo dono no chat."
  }
 ]

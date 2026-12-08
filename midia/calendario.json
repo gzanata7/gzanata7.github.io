@@ -696,5 +696,18 @@
     "status": "publicado",
     "obs": "Vídeo real enviado pelo dono em 08/12. Aprovado no chat ('posta o vídeo'). Metricool 08/12 13h28: Instagram (reel) + TikTok + YouTube Short. Sem selo de IA. Metricool post 459564472. Publicado 08/12 13h28. YouTube saiu sem a capa personalizada (aviso do Metricool).",
     "media_id": "instagram Dgsbv4zJygy; tiktok 7716970874662079752; youtube pb08FNcGy1Q"
+  },
+  {
+    "data": "2026-12-08",
+    "ordem": 3,
+    "tipo": "reel",
+    "grade": false,
+    "video": "https://gzanata7.github.io/midia/2026-12/R0812_sol_arpoador.mp4",
+    "capa": null,
+    "legenda": "Não é IA, faz sol no Rio 😂☀️\n📍 Arpoador, Ipanema\n\nHospedagem no Rio e em Niterói: link na bio.\n\n#ipanema #arpoador #riodejaneiro #verao #praia",
+    "legenda_tiktok": "Não é IA, faz sol no Rio 😂☀️ #ipanema #arpoador #riodejaneiro #verao",
+    "status": "publicado",
+    "media_id": "instagram DgskrIrBCe1; tiktok 7716991040737201428; youtube zvZiEs5IlXg",
+    "obs": "Vídeo real enviado pelo dono em 08/12, aprovado no chat ('poste esse aí agora'). Metricool 08/12 14h46 nas 3 redes. Sem 'a pé da praia' e sem 'comenta X' (ManyChat não confirmado)."
   }
 ]

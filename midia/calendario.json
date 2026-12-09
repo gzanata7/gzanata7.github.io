@@ -709,5 +709,17 @@
     "status": "publicado",
     "media_id": "instagram DgskrIrBCe1; tiktok 7716991040737201428; youtube zvZiEs5IlXg",
     "obs": "Vídeo real enviado pelo dono em 08/12, aprovado no chat ('poste esse aí agora'). Metricool 08/12 14h46 nas 3 redes. Sem 'a pé da praia' e sem 'comenta X' (ManyChat não confirmado)."
+  },
+  {
+    "data": "2026-12-08",
+    "ordem": 4,
+    "tipo": "reel",
+    "grade": false,
+    "video": "https://gzanata7.github.io/midia/2026-12/R0812_arcoiris_arpoador.mp4",
+    "capa": "https://gzanata7.github.io/midia/2026-12/R0812_arcoiris_arpoador_capa.jpg",
+    "legenda": "Amanheceu assim no Rio e ninguém tá acreditando 🌈\n📍 Arpoador, com vista pro Dois Irmãos\n\nHospedagem no Rio e em Niterói: link na bio.\n\n#arpoador #ipanema #riodejaneiro #arcoiris #nascerdosol",
+    "legenda_tiktok": "Amanheceu assim no Rio e ninguém tá acreditando 🌈 #arpoador #ipanema #riodejaneiro #arcoiris",
+    "status": "agendado",
+    "obs": "Vídeo real enviado pelo dono em 08/12, legenda feita pelo Claude e aprovada no chat ('pode postar'). Metricool post 460127737, 08/12 21h18: Instagram (reel) + TikTok + YouTube Short. Sem selo de IA."
   }
 ]

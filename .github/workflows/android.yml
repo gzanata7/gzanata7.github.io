@@ -7,6 +7,9 @@ on:
     branches: [app-lojas]
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   android:
     runs-on: ubuntu-latest
@@ -44,3 +47,14 @@ jobs:
         with:
           name: ZV-Acomodacoes-play-store-aab-sem-assinatura
           path: android/app/build/outputs/bundle/release/app-release.aab
+
+      # Link fixo para baixar o APK de teste no celular:
+      # https://github.com/gzanata7/gzanata7.github.io/releases/download/app-teste/ZV-Acomodacoes-teste.apk
+      - name: Publicar APK de teste no link fixo
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp android/app/build/outputs/apk/debug/app-debug.apk ZV-Acomodacoes-teste.apk
+          gh release view app-teste >/dev/null 2>&1 || gh release create app-teste --target app-lojas --prerelease \
+            --title "App ZV - versão de teste" --notes "Versão de teste do app da ZV Acomodações para Android. Não é a versão da loja."
+          gh release upload app-teste ZV-Acomodacoes-teste.apk --clobber

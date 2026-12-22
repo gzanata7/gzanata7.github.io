@@ -1,0 +1,33 @@
+# Confere se o app do iPhone compila (no simulador, sem assinatura).
+# A versão para a App Store só é gerada depois que a conta da Apple estiver aprovada.
+name: App iPhone (conferência)
+
+on:
+  push:
+    branches: [app-lojas]
+  workflow_dispatch:
+
+jobs:
+  ios:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Instalar dependências
+        run: npm ci
+
+      - name: Copiar o app para o projeto iPhone
+        run: npm run sync -- ios
+
+      - name: Compilar para o simulador
+        working-directory: ios/App
+        run: |
+          xcodebuild -project App.xcodeproj -scheme App -configuration Debug \
+            -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' \
+            CODE_SIGNING_ALLOWED=NO build | tail -n 40
+          test ${PIPESTATUS[0]} -eq 0

@@ -1,0 +1,24 @@
+{
+  "appId": "br.com.zvacomodacoes.app",
+  "appName": "ZV Acomodações",
+  "webDir": "www",
+  "backgroundColor": "#0E0E0E",
+  "android": {
+    "backgroundColor": "#0E0E0E"
+  },
+  "ios": {
+    "backgroundColor": "#0E0E0E",
+    "contentInset": "never"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": false,
+      "backgroundColor": "#0E0E0E",
+      "showSpinner": false
+    },
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_zv",
+      "iconColor": "#C9A24A"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+# Monta o app Android da ZV na nuvem (gratuito em repositório público).
+# Gera: APK de teste (instala direto no celular) e AAB (o arquivo que vai para a Google Play).
+name: App Android
+
+on:
+  push:
+    branches: [app-lojas]
+  workflow_dispatch:
+
+jobs:
+  android:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: Instalar dependências
+        run: npm ci
+
+      - name: Copiar o app para o projeto Android
+        run: npm run sync -- android
+
+      - name: Montar APK de teste e AAB
+        working-directory: android
+        run: |
+          chmod +x gradlew
+          ./gradlew --no-daemon assembleDebug bundleRelease
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ZV-Acomodacoes-teste-apk
+          path: android/app/build/outputs/apk/debug/app-debug.apk
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ZV-Acomodacoes-play-store-aab-sem-assinatura
+          path: android/app/build/outputs/bundle/release/app-release.aab

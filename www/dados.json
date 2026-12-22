@@ -1,0 +1,162 @@
+{
+  "versao": "2026-12-22",
+  "empresa": {
+    "nome": "ZV Acomodações",
+    "whatsapp": "5521970603757",
+    "telefone": "+5521970603757",
+    "email": "contato@zvacomodacoes.com.br",
+    "instagram": "https://www.instagram.com/zvacomodacoes/",
+    "site": "https://www.zvacomodacoes.com.br/",
+    "areaProprietario": "https://www.zvacomodacoes.com.br/proprietario/",
+    "avaliarGoogle": "https://maps.google.com/maps?cid=17414896982748425837",
+    "atendimento": "Todos os dias, das 8h às 22h"
+  },
+  "imoveis": [
+    {
+      "id": "marina",
+      "nome": "Casa na Marina",
+      "regiao": "Angra dos Reis",
+      "resumo": "5 quartos · até 10 hóspedes",
+      "airbnb": "https://www.airbnb.com.br/h/angracasa1",
+      "fotos": [
+        ["img/angra-marina-01.jpg", "Piscina e deck de frente para a marina"],
+        ["img/angra-marina-02.jpg", "Fachada da casa com piscina e deck"],
+        ["img/angra-marina-03.jpg", "Vista da varanda para a marina e os barcos"],
+        ["img/foto-00.jpg", "Sala de jantar integrada à varanda"],
+        ["img/angra-marina-05.jpg", "Cozinha equipada com ilha"],
+        ["img/angra-marina-06.jpg", "Suíte com sacada para a marina"],
+        ["img/angra-marina-07.jpg", "Suíte com porta para a varanda"],
+        ["img/angra-marina-08.jpg", "Suíte de casal"],
+        ["img/angra-marina-09.jpg", "Quarto com duas camas de solteiro"],
+        ["img/angra-marina-10.jpg", "Banheiro com janela"],
+        ["img/angra-marina-11.jpg", "Banheiro da suíte"],
+        ["img/angra-marina-12.jpg", "Academia com aparelhos de pilates"]
+      ],
+      "guia": { "dicas": "angra" }
+    },
+    {
+      "id": "piscina",
+      "nome": "Casa com Piscina e Vista",
+      "regiao": "Angra dos Reis",
+      "resumo": "4 quartos · até 8 hóspedes",
+      "airbnb": "https://www.airbnb.com.br/h/angracasa22",
+      "fotos": [
+        ["img/angra-piscina-01.jpg", "Piscina com espreguiçadeiras e vista para a serra"],
+        ["img/angra-piscina-02.jpg", "Deck com lounge à beira do canal"],
+        ["img/angra-piscina-03.jpg", "Espaço gourmet com churrasqueira"],
+        ["img/angra-piscina-04.jpg", "Sala de estar com sofá em L"],
+        ["img/angra-piscina-05.jpg", "Sala de jantar integrada à sala de estar"],
+        ["img/angra-piscina-06.jpg", "Suíte de casal"],
+        ["img/angra-piscina-07.jpg", "Quarto com porta para a varanda"],
+        ["img/angra-piscina-08.jpg", "Quarto de casal com banheiro"],
+        ["img/angra-piscina-09.jpg", "Quarto com duas camas de solteiro"],
+        ["img/angra-piscina-10.jpg", "Banheiro com box de vidro"]
+      ],
+      "guia": { "dicas": "angra" }
+    },
+    {
+      "id": "niteroi",
+      "nome": "Studio Niterói",
+      "regiao": "Niterói",
+      "resumo": "1 quarto + sofá-cama · até 4 hóspedes",
+      "airbnb": "https://www.airbnb.com.br/h/saosebastiao30",
+      "fotos": [
+        ["img/studio-niteroi-capa.jpg", "Fachada do prédio do Studio Niterói"],
+        ["img/foto-11.jpg", "Cama com roupão e kit de amenities"],
+        ["img/foto-21.jpg", "Quarto com janela ampla"],
+        ["img/foto-50.jpg", "Sofá e mesa de jantar"],
+        ["img/foto-36.jpg", "Sala com sofá-cama"],
+        ["img/foto-51.jpg", "Sala com TV"],
+        ["img/foto-16.jpg", "Cozinha com cooktop de indução"]
+      ],
+      "guia": { "dicas": "niteroi" }
+    },
+    {
+      "id": "leblon",
+      "nome": "Apartamento Leblon",
+      "regiao": "Leblon",
+      "resumo": "3 quartos · até 6 hóspedes",
+      "airbnb": "https://www.airbnb.com.br/h/leblon470",
+      "fotos": [
+        ["img/foto-41.jpg", "Sala com sofá de couro"],
+        ["img/foto-01.jpg", "Sala de estar e jantar"],
+        ["img/foto-26.jpg", "Mesa de jantar"],
+        ["img/foto-45.jpg", "Quarto de casal"],
+        ["img/foto-08.jpg", "Quarto de casal com TV"],
+        ["img/foto-33.jpg", "Segundo quarto"],
+        ["img/foto-42.jpg", "Quarto com beliche e bancada"],
+        ["img/foto-37.jpg", "Bancada de trabalho"],
+        ["img/foto-27.jpg", "Cozinha"],
+        ["img/foto-28.jpg", "Cozinha integrada à área de serviço"],
+        ["img/foto-10.jpg", "Banheiro"],
+        ["img/foto-04.jpg", "Segundo banheiro"],
+        ["img/foto-40.jpg", "Varanda com jardim vertical"]
+      ],
+      "guia": { "dicas": "zonasul" }
+    },
+    {
+      "id": "ipanema",
+      "nome": "Apartamento Ipanema",
+      "regiao": "Ipanema",
+      "resumo": "1 quarto · até 2 hóspedes",
+      "airbnb": "https://www.airbnb.com.br/h/ipacopaarpoador",
+      "fotos": [
+        ["img/foto-49.jpg", "Praia de Ipanema com o Dois Irmãos"],
+        ["img/foto-30.jpg", "Quarto amplo com piso de taco"],
+        ["img/foto-07.jpg", "Quarto de casal"],
+        ["img/foto-32.jpg", "Quarto com ar-condicionado e TV"],
+        ["img/foto-23.jpg", "Sala com sofá"],
+        ["img/foto-38.jpg", "Cozinha americana com bancada"],
+        ["img/foto-18.jpg", "Bancada com banquetas"],
+        ["img/foto-17.jpg", "Cozinha"]
+      ],
+      "guia": { "dicas": "zonasul" }
+    }
+  ],
+  "guiaGeral": {
+    "checkin": null,
+    "checkout": null,
+    "acesso": "A senha do Wi-Fi e as instruções de entrada chegam pelo WhatsApp da ZV antes do check-in. Se não receber, chame a gente.",
+    "regras": null,
+    "saida": [
+      "Feche janelas e portas e desligue o ar-condicionado e as luzes.",
+      "Deixe a louça lavada ou na pia, como combinado na reserva.",
+      "Avise a ZV pelo WhatsApp quando sair do imóvel."
+    ]
+  },
+  "emergencias": [
+    ["Polícia", "190"],
+    ["SAMU (ambulância)", "192"],
+    ["Bombeiros", "193"],
+    ["Defesa Civil", "199"]
+  ],
+  "dicas": {
+    "angra": {
+      "titulo": "Angra dos Reis",
+      "itens": [
+        "Passeios de barco pelas ilhas saem das marinas e do cais de Santa Luzia, no centro. Reserve com antecedência na alta temporada.",
+        "A travessia para a Ilha Grande leva de 40 minutos a 1h30, conforme o barco. Vá cedo e confira o horário da volta.",
+        "O sol é forte o ano todo: protetor solar, chapéu e água sempre à mão.",
+        "Para compras de mercado, abasteça antes de chegar ou peça entrega. Pergunte à ZV as opções perto da casa."
+      ]
+    },
+    "zonasul": {
+      "titulo": "Leblon e Ipanema",
+      "itens": [
+        "O pôr do sol no Arpoador é um dos programas mais famosos do Rio. Chegue uns 30 minutos antes.",
+        "Na praia, leve só o necessário: celular, um cartão e a chave. Evite deixar pertences sozinhos na areia.",
+        "O metrô tem estações em Ipanema (General Osório e Nossa Senhora da Paz) e no Leblon (Antero de Quental).",
+        "Aos domingos e feriados, a pista da orla fecha para carros e vira área de lazer."
+      ]
+    },
+    "niteroi": {
+      "titulo": "Niterói",
+      "itens": [
+        "O MAC, Museu de Arte Contemporânea de Niemeyer, tem uma das vistas mais bonitas da Baía de Guanabara.",
+        "As barcas da Praça Arariboia levam ao centro do Rio em cerca de 20 minutos.",
+        "As praias de Itacoatiara e Camboinhas, na Região Oceânica, são ótimas para um dia de sol.",
+        "O Parque da Cidade tem mirante com vista para o Rio e para as praias de Niterói."
+      ]
+    }
+  }
+}
